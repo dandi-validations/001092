@@ -1,0 +1,30 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:01:06,335 [    INFO] Validating 3 files
+2026-12-13 04:01:11,716 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:01:12,246 [    INFO] [1/3] sub-ID-of-experimental-subject/sub-ID-of-experimental-subject_obj-put4sl_ophys.nwb: 2 issues
+2026-12-13 04:01:12,442 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:01:12,485 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:01:12,948 [    INFO] [2/3] sub-ID-of-experimental-subject/sub-ID-of-experimental-subject_obj-15xi7bb_ophys.nwb: 2 issues
+2026-12-13 04:01:13,001 [    INFO] [3/3] sub-ID-of-experimental-subject/sub-ID-of-experimental-subject_obj-tj7hwp_ophys.nwb: 2 issues
+2026-12-13 04:01:13,553 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 9
+By severity:
+  WARNING: 6
+  INFO: 3
+By validator:
+  nwbinspector: 6
+  dandi: 3
+By standard:
+  N/A: 6
+  DANDI-LAYOUT: 3
+2026-12-13 04:01:13,553 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.01.03Z-4146.log
+2026-12-13 04:01:14,358 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.01.14Z-5641.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
